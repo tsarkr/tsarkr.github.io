@@ -171,7 +171,7 @@ layout: default
   - 웹 도슨트: 그래프 조회, Text-to-Cypher, 하이브리드 기록 검색(BM25 + dense + cross-encoder), LLM 서사 생성
   - 평가: 벤치마크, 시스템 비교, 전문가 검증
 * **GitHub:** [tsarkr/D-CENT](https://github.com/tsarkr/D-CENT)
-* **SITE:** [https://gyungmin.tsar.kr/D-CENT/](https://gyungmin.tsar.kr/D-CENT/)
+* **SITE:** [https://tsar.kr/D-CENT/](https://tsar.kr/D-CENT/)
 
 ## Darkstar: Professional OWL 2 RL Ontology Editor
 * **언어:** Rust
@@ -182,13 +182,13 @@ layout: default
   - SPARQL 1.1 및 Manchester Syntax DL Query 지원
   - Turtle / RDF/XML / N-Triples 입출력, `owl:imports` 처리, Undo/Redo
 * **GitHub:** [tsarkr/darkstar](https://github.com/tsarkr/darkstar)
-* **SITE:** [https://gyungmin.tsar.kr/darkstar/](https://gyungmin.tsar.kr/darkstar/)
+* **SITE:** [https://tsar.kr/darkstar/](https://tsar.kr/darkstar/)
 
 ## Hexedit
 * **언어:** TypeScript (React, Vite)
 * **설명:** 브라우저에서 동작하는 웹 기반 16진수(Hex) 편집기 및 바이너리 확인 도구
 * **GitHub:** [tsarkr/hexedit](https://github.com/tsarkr/hexedit)
-* **SITE:** [https://gyungmin.tsar.kr/hexedit/](https://gyungmin.tsar.kr/hexedit/)
+* **SITE:** [https://tsar.kr/hexedit/](https://tsar.kr/hexedit/)
 
 ## K-pop Demon Hunters (K-D-H) 댓글 분석
 * **언어:** Python

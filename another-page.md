@@ -14,9 +14,9 @@ GitHub 계정 [tsarkr](https://github.com/tsarkr)의 공개 저장소입니다. 
 
 | 저장소 | 언어 | 내용 |
 |---|---|---|
-| [D-CENT](https://github.com/tsarkr/D-CENT) | Python, PHP | 3·1운동 기록 기반 RAG 역사 서사 재구성 프레임워크 ([사이트](https://gyungmin.tsar.kr/D-CENT/)) |
-| [darkstar](https://github.com/tsarkr/darkstar) | Rust | OWL 2 RL 온톨로지 편집기·추론 엔진 ([사이트](https://gyungmin.tsar.kr/darkstar/)) |
-| [hexedit](https://github.com/tsarkr/hexedit) | TypeScript | 웹 기반 16진수 편집기 ([사이트](https://gyungmin.tsar.kr/hexedit/)) |
+| [D-CENT](https://github.com/tsarkr/D-CENT) | Python, PHP | 3·1운동 기록 기반 RAG 역사 서사 재구성 프레임워크 ([사이트](https://tsar.kr/D-CENT/)) |
+| [darkstar](https://github.com/tsarkr/darkstar) | Rust | OWL 2 RL 온톨로지 편집기·추론 엔진 ([사이트](https://tsar.kr/darkstar/)) |
+| [hexedit](https://github.com/tsarkr/hexedit) | TypeScript | 웹 기반 16진수 편집기 ([사이트](https://tsar.kr/hexedit/)) |
 | [K-D-H](https://github.com/tsarkr/K-D-H) | Python | 「케이팝 데몬 헌터스」 유튜브 댓글 분석 |
 | [k-heritage](https://github.com/tsarkr/k-heritage) | Python | 국가유산채널 유튜브 댓글 텍스트 마이닝 |
 | [kci_scrape](https://github.com/tsarkr/kci_scrape) | Python | KCI 논문 수집, 연구 동향·공저 네트워크 분석 |
@@ -26,7 +26,7 @@ GitHub 계정 [tsarkr](https://github.com/tsarkr)의 공개 저장소입니다. 
 ---
 
 # D-CENT
-[GitHub](https://github.com/tsarkr/D-CENT) | [Site](https://gyungmin.tsar.kr/D-CENT/)
+[GitHub](https://github.com/tsarkr/D-CENT) | [Site](https://tsar.kr/D-CENT/)
 
 Digital Contextualized Entity & Narrative Technology. 3·1운동 기록을 PostgreSQL, TEI, CIDOC-CRM, Neo4j로 연결하고, 질문마다 날짜가 있는 사건 서사를 기록 인용과 함께 재구성합니다.
 
@@ -38,7 +38,7 @@ Digital Contextualized Entity & Narrative Technology. 3·1운동 기록을 Postg
 English: A RAG-based research framework that links March First Movement records through PostgreSQL, TEI, CIDOC-CRM, and Neo4j and reconstructs dated narratives with citations to the records.
 
 # Darkstar
-[GitHub](https://github.com/tsarkr/darkstar) | [Site](https://gyungmin.tsar.kr/darkstar/)
+[GitHub](https://github.com/tsarkr/darkstar) | [Site](https://tsar.kr/darkstar/)
 
 Rust로 만든 OWL 2 RL 온톨로지 편집기이자 추론 엔진(Protégé 대안)입니다.
 

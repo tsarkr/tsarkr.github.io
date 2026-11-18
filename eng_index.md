@@ -176,7 +176,7 @@ layout: default
   - Web docent: graph view, Text-to-Cypher, hybrid record retrieval (BM25 + dense + cross-encoder), LLM narrative generation
   - Evaluation: benchmark, system comparison, expert validation
 * **GitHub:** [tsarkr/D-CENT](https://github.com/tsarkr/D-CENT)
-* **Site:** [https://gyungmin.tsar.kr/D-CENT/](https://gyungmin.tsar.kr/D-CENT/)
+* **Site:** [https://tsar.kr/D-CENT/](https://tsar.kr/D-CENT/)
 
 ## Darkstar: Professional OWL 2 RL Ontology Editor
 * **Language:** Rust
@@ -187,13 +187,13 @@ layout: default
   - SPARQL 1.1 and Manchester Syntax DL query support
   - Turtle / RDF/XML / N-Triples I/O, `owl:imports` resolution, undo/redo
 * **GitHub:** [tsarkr/darkstar](https://github.com/tsarkr/darkstar)
-* **Site:** [https://gyungmin.tsar.kr/darkstar/](https://gyungmin.tsar.kr/darkstar/)
+* **Site:** [https://tsar.kr/darkstar/](https://tsar.kr/darkstar/)
 
 ## Hexedit
 * **Language:** TypeScript (React, Vite)
 * **Description:** A web-based hexadecimal editor and binary inspection tool that runs in the browser
 * **GitHub:** [tsarkr/hexedit](https://github.com/tsarkr/hexedit)
-* **Site:** [https://gyungmin.tsar.kr/hexedit/](https://gyungmin.tsar.kr/hexedit/)
+* **Site:** [https://tsar.kr/hexedit/](https://tsar.kr/hexedit/)
 
 ## K-pop Demon Hunters (K-D-H) Comment Analysis
 * **Language:** Python
