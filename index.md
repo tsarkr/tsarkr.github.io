@@ -2,7 +2,7 @@
 layout: default
 ---
 
-[Eng](./eng_index.html) | [박사과정생 연구기록](./another-page.html)
+[Eng](./eng_index.html?lang=en) | [박사과정생 연구기록](./another-page.html)
 
 # 일반사항
 

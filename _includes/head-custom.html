@@ -3,6 +3,34 @@
 <!-- Setup Google Analytics -->
 {% include head-custom-google-analytics.html %}
 
+<!-- Language handling: non-Korean browsers default to the English page -->
+<script>
+  (function () {
+    var KEY = 'preferredLang';
+    var params = new URLSearchParams(window.location.search);
+    var lang = params.get('lang');
+    try {
+      if (lang === 'ko' || lang === 'en') localStorage.setItem(KEY, lang);
+    } catch (e) {}
+    {% if page.url == '/' or page.url == '/index.html' %}
+    if (lang === 'ko') return;
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (saved === 'ko') return;
+    var langs = navigator.languages && navigator.languages.length
+      ? navigator.languages
+      : [navigator.language || navigator.userLanguage || ''];
+    var isKorean = false;
+    for (var i = 0; i < langs.length; i++) {
+      if (String(langs[i]).toLowerCase().indexOf('ko') === 0) { isKorean = true; break; }
+    }
+    if (saved === 'en' || !isKorean) {
+      window.location.replace('{{ "/eng_index.html" | relative_url }}');
+    }
+    {% endif %}
+  })();
+</script>
+
 <!-- You can set your favicon here -->
 <!-- link rel="shortcut icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}" -->
 

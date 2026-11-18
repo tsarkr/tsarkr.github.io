@@ -2,7 +2,7 @@
 layout: default
 ---
 
-[Kor](./index.html) | [Ph.D. Research Notes](./another-page.html)
+[Kor](./index.html?lang=ko) | [Ph.D. Research Notes](./another-page.html)
 
 # General Overview
 
