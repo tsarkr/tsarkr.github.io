@@ -178,6 +178,18 @@ layout: default
 * **GitHub:** [tsarkr/D-CENT](https://github.com/tsarkr/D-CENT)
 * **Site:** [https://tsar.kr/D-CENT/](https://tsar.kr/D-CENT/)
 
+## Sillok-LM & Digital Chunchugwan (Annals of the Joseon Dynasty AI Explorer)
+* **Language:** Python, JavaScript
+* **Description:** A digital humanities project built on all 381,701 articles (about 67.7M Classical Chinese characters) of the Annals of the Joseon Dynasty published by the National Institute of Korean History (NIKH). It combines a primary-source search and exploration platform with LLaMA-architecture Classical Chinese language models trained from scratch.
+* **Key Features:**
+  - Archive explorer: SQLite FTS5 + BM25 full-text search, natural-language query parsing with historical synonym expansion, links to the official NIKH archive for verification
+  - Source viewer: Hangul `<ruby>` readings above Hanja, 5,873 historiographer commentaries (*Saron*) extracted and filterable, glossary of court offices and terms
+  - Language models: Sillok-100M (100.7M params) published on Hugging Face; Sillok-350M (347.1M params) currently pretraining
+  - Data processing: hierarchical XML parsing (date inheritance, *Saron* separation), 32K byte-level BPE tokenizer
+* **GitHub:** [tsarkr/sillok](https://github.com/tsarkr/sillok)
+* **Hugging Face:** [darkstar-11e/sillok-100m](https://huggingface.co/darkstar-11e/sillok-100m)
+* **Site:** [https://sillok.tsar.kr](https://sillok.tsar.kr)
+
 ## Darkstar: Professional OWL 2 RL Ontology Editor
 * **Language:** Rust
 * **Description:** A Rust-based OWL 2 RL ontology editor and inference engine (a Protégé alternative) with SPARQL/DL queries, inference explanations, dynamic plugins, and graph visualization.

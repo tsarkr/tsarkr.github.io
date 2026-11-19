@@ -15,6 +15,7 @@ GitHub 계정 [tsarkr](https://github.com/tsarkr)의 공개 저장소입니다. 
 | 저장소 | 언어 | 내용 |
 |---|---|---|
 | [D-CENT](https://github.com/tsarkr/D-CENT) | Python, PHP | 3·1운동 기록 기반 RAG 역사 서사 재구성 프레임워크 ([사이트](https://tsar.kr/D-CENT/)) |
+| [sillok](https://github.com/tsarkr/sillok) | Python | 조선왕조실록 원문 탐서관 + From-scratch 고전 한문 언어모델 ([사이트](https://sillok.tsar.kr), [HF](https://huggingface.co/darkstar-11e/sillok-100m)) |
 | [darkstar](https://github.com/tsarkr/darkstar) | Rust | OWL 2 RL 온톨로지 편집기·추론 엔진 ([사이트](https://tsar.kr/darkstar/)) |
 | [hexedit](https://github.com/tsarkr/hexedit) | TypeScript | 웹 기반 16진수 편집기 ([사이트](https://tsar.kr/hexedit/)) |
 | [K-D-H](https://github.com/tsarkr/K-D-H) | Python | 「케이팝 데몬 헌터스」 유튜브 댓글 분석 |
@@ -36,6 +37,19 @@ Digital Contextualized Entity & Narrative Technology. 3·1운동 기록을 Postg
 - MCP 클라이언트용 읽기 전용 데이터베이스 도구 제공
 
 English: A RAG-based research framework that links March First Movement records through PostgreSQL, TEI, CIDOC-CRM, and Neo4j and reconstructs dated narratives with citations to the records.
+
+# Sillok-LM & 디지털 춘추관
+[GitHub](https://github.com/tsarkr/sillok) | [Site](https://sillok.tsar.kr) | [Hugging Face](https://huggingface.co/darkstar-11e/sillok-100m)
+
+국사편찬위원회 조선왕조실록 원문 전체(673개 XML, 30개 실록, 381,701건, 한문 67,707,578자)를 바탕으로 한 원문 탐서관과 From-scratch 고전 한문 언어모델입니다.
+
+- 원문 탐서관: SQLite FTS5 + BM25 전문 검색, 일상 한국어 질의를 실록 용어로 확장(예: 언문, 안여, 파천), 검색 결과별 국사편찬위원회 원문 링크
+- 원문 뷰어: 한자 위 한글 독음(`<ruby>`), `<postScript type="史論">` 기반 사론 5,873건 분리·필터, 관직·관청 용어 풀이
+- 데이터 처리: `history.dtd` 기반 XML 파싱, 년→월→일→기사 계층 날짜 상속, 32K Byte-Level BPE 토크나이저
+- 언어모델: Sillok-100M(100.7M, 12L/768H) Hugging Face 공개(`LlamaForCausalLM` safetensors), Sillok-350M(347.1M, 26L/1024H, GQA) 사전학습 진행 중
+- 운영: Vercel 프론트엔드 + Cloudflare Tunnel + Colab GPU 백엔드, 세션 자동 복구 데몬
+
+English: A primary-source explorer and from-scratch Classical Chinese language models built on all 381,701 articles of the Annals of the Joseon Dynasty — FTS5/BM25 search with historical synonym expansion, ruby readings, 5,873 extracted *Saron* commentaries, and Sillok-100M published on Hugging Face.
 
 # Darkstar
 [GitHub](https://github.com/tsarkr/darkstar) | [Site](https://tsar.kr/darkstar/)

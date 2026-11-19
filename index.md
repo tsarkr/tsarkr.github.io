@@ -173,6 +173,18 @@ layout: default
 * **GitHub:** [tsarkr/D-CENT](https://github.com/tsarkr/D-CENT)
 * **SITE:** [https://tsar.kr/D-CENT/](https://tsar.kr/D-CENT/)
 
+## Sillok-LM & 디지털 춘추관 (조선왕조실록 AI 역사 탐서관)
+* **언어:** Python, JavaScript
+* **설명:** 국사편찬위원회 조선왕조실록 원문 381,701건(한문 약 6,770만 자)을 기반으로, 원문 검색·탐색 플랫폼과 처음부터(from scratch) 학습한 LLaMA 구조의 고전 한문 생성형 언어모델을 결합한 디지털 인문학 프로젝트입니다.
+* **주요 기능:**
+  - 원문 탐서관: SQLite FTS5 + BM25 전문 검색, 자연어 질의 파싱과 역사 용어 동의어 확장, 국사편찬위원회 원문 링크 교차 검증
+  - 원문 뷰어: 한자 위 한글 독음 `<ruby>` 표시, 사론(史論) 5,873건 추출 및 필터, 관직·관청 용어 풀이
+  - 언어모델: Sillok-100M(100.7M 파라미터) Hugging Face 공개, Sillok-350M(347.1M) 사전학습 진행 중
+  - 데이터 처리: XML 계층 파싱(날짜 상속, 사론 분리), 32K Byte-Level BPE 토크나이저
+* **GitHub:** [tsarkr/sillok](https://github.com/tsarkr/sillok)
+* **Hugging Face:** [darkstar-11e/sillok-100m](https://huggingface.co/darkstar-11e/sillok-100m)
+* **SITE:** [https://sillok.tsar.kr](https://sillok.tsar.kr)
+
 ## Darkstar: Professional OWL 2 RL Ontology Editor
 * **언어:** Rust
 * **설명:** Rust로 개발한 OWL 2 RL 온톨로지 편집기이자 추론 엔진입니다(Protégé 대안). SPARQL 및 DL 쿼리, 추론 설명, 동적 플러그인, 그래프 시각화 기능을 제공합니다.
